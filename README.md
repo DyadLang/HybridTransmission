@@ -15,6 +15,16 @@ of fuel burnt and battery drained.
 The car is a torque-split hybrid with a power-split planetary gearset, and it
 drives the EPA Highway Fuel Economy Test (HWFET) cycle.
 
+## Get this demo
+
+This demo is part of the [DyadDemos](https://github.com/DyadLang/DyadDemos) collection.
+Get it on its own with:
+
+```sh
+git clone https://github.com/DyadLang/HybridTransmission.git
+cd HybridTransmission
+```
+
 ## Models
 
 The library is defined in a single Dyad file (`dyad/hybrid_transmission.dyad`)
@@ -76,7 +86,7 @@ Modeling choices worth knowing:
 
 Requires Dyad 3.6 (Julia 1.13.4). See the [Dyad 3.6 upgrade validation report](docs/upgrade-3.6-validation.md) for analysis results and regression checks (the [Dyad 3.5 report](docs/upgrade-3.5-validation.md) is kept as a record).
 
-Download this folder to your machine and open it in VS Code with the [Dyad
+Open the cloned folder in VS Code with the [Dyad
 extension](https://help.juliahub.com/dyad/dev/getting_started/).
 
 ### Analysis Notebook
