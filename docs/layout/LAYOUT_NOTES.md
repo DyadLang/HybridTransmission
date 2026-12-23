@@ -39,7 +39,7 @@ lock-orientation unpin-ports port-edges opt:routingRefinement=2 grid:20x14
 $(pin drive_cycle 2 10) $(pin controller 10 10) $(pin engine 18 3) $(pin mg1 18 10) $(pin mg2 18 17)
 $(pin transmission 25 10) $(pin vehicle 31 10) $(pin battery 24 17)
 ```
-extract → edit_problem → solve (2 crossings) → `patch_psh.py sol0.json sol.json` → apply → verify_edges.
+extract → edit the problem JSON → solve (2 crossings) → `patch_psh.py sol0.json sol.json` → apply → check edges.
 
 ## 4. `patch_psh.py`
 Removes a 0.25-square jog on the engine-omega entry and moves the two bottom feedback runs
