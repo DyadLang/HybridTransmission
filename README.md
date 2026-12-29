@@ -27,7 +27,8 @@ cd HybridTransmission
 
 ## Models
 
-The library is defined in a single Dyad file (`dyad/hybrid_transmission.dyad`)
+The library is defined in the Dyad files under `dyad/` (one file per component,
+for example `dyad/ecms_controller.dyad` and `dyad/power_split_hybrid.dyad`),
 containing the following components:
 
 - **HybridEngine** -- [Atkinson cycle](https://en.wikipedia.org/wiki/Atkinson_cycle) petrol engine (74 kW / 99 hp), the efficiency-favouring cycle hybrids normally use with a BSFC (Brake
@@ -64,8 +65,10 @@ That price is the equivalence factor `s`. It rises as the battery falls below
 its target charge, pushing work onto the engine; it falls as the battery fills,
 pushing work onto the motors.
 
-Over the full 765-second highway cycle, this keeps the battery near where it
-started.
+As shipped, the controller does not sustain charge over the full 765-second
+highway cycle: the battery's state of charge falls from 0.60 to
+about 0.37 by 400 s and ends at about 0.40 (the analysis's test case expects
+0.40). Improving that is what demo prompts 2 and 3 below ask for.
 
 Modeling choices worth knowing:
 
